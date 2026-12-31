@@ -40,3 +40,7 @@ dist/
 **/.kiro/
 .kirocrew/
 **/.kirocrew/
+
+# Claude Code: personal settings (CLAUDE.md and .claude/settings.json are shared)
+.claude/settings.local.json
+CLAUDE.local.md
